@@ -1,0 +1,32 @@
+
+
+# 引擎生成的快取與暫存檔 (絕對不能進 Git 的三大巨頭)
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# 編譯生成的二進制檔與建置資料 (如果是純藍圖專案，通常是空的)
+Binaries/
+Build/
+
+# 開發環境與編輯器設定 (Visual Studio, VS Code, Rider 等)
+.vscode/
+.vs/
+.idea/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+# 作業系統產生的隱藏垃圾檔
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+Thumbs.db
+ehthumbs.db
